@@ -350,3 +350,69 @@ footer h2 {
     font-size: 15px;
     color: #79552d;
 }
+/* AUDIO GUIDE */
+
+#audioGuide {
+    background: #efe3ce;
+    padding: 70px 10%;
+    text-align: center;
+}
+
+#audioGuide h2 {
+    color: #392719;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+#audioGuide > p {
+    color: #70563b;
+    margin-bottom: 30px;
+}
+
+.audio-box {
+    max-width: 600px;
+    margin: auto;
+    padding: 35px;
+    background: #fffaf1;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(57, 39, 25, 0.12);
+}
+
+#audioPlace {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #c9a879;
+    border-radius: 8px;
+    font-size: 16px;
+    margin-bottom: 22px;
+    background: white;
+    color: #392719;
+}
+
+.audio-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.audio-buttons button {
+    padding: 13px 25px;
+    background: #8b6037;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.audio-buttons button:hover {
+    background: #392719;
+    transform: translateY(-2px);
+}
+
+#audioStatus {
+    margin-top: 22px;
+    color: #70563b;
+}
