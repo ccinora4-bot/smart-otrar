@@ -154,3 +154,32 @@ footer h2 {
     overflow: hidden;
     box-shadow: 0 5px 20px #00000020;
 }
+
+.map-container {
+    margin-top: 30px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px #00000020;
+}
+
+.map-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.map-buttons a {
+    background: #79552d;
+    color: white;
+    padding: 14px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.map-buttons a:hover {
+    background: #b88646;
+    transform: translateY(-3px);
+}
