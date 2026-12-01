@@ -300,3 +300,53 @@ footer h2 {
     padding: 18px;
     color: #79552d;
 }
+
+#audioGuide {
+    background: #efe5d3;
+}
+
+.audio-box {
+    max-width: 600px;
+    margin: 30px auto 0;
+    padding: 35px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #00000015;
+}
+
+#audioPlace {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #b88646;
+    border-radius: 7px;
+    font-size: 16px;
+    font-family: Georgia, serif;
+    margin-bottom: 20px;
+}
+
+.audio-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.audio-buttons button {
+    background: #79552d;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.audio-buttons button:hover {
+    background: #b88646;
+}
+
+#audioStatus {
+    margin-top: 20px;
+    font-size: 15px;
+    color: #79552d;
+}
