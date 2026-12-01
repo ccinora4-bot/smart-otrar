@@ -211,7 +211,42 @@ footer h2 {
     font-weight: bold;
     transition: 0.3s;
 }
+#facts {
+    padding: 70px 8%;
+    background: #f8f3e9;
+    text-align: center;
+}
 
+.facts-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+.fact-card {
+    background: white;
+    padding: 30px;
+    width: 250px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #00000015;
+    transition: 0.3s;
+}
+
+.fact-card:hover {
+    transform: translateY(-8px);
+}
+
+.fact-card h3 {
+    color: #a4773e;
+    font-size: 32px;
+}
+
+.fact-card h4 {
+    color: #654321;
+    margin: 15px 0;
+}
 .map-buttons a:hover {
     background: #b88646;
     transform: translateY(-3px);
