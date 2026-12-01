@@ -281,7 +281,21 @@ footer h2 {
     height: 200px;
     object-fit: cover;
 }
+#languageSelect {
+    background: #b88646;
+    color: white;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    font-family: Georgia, serif;
+}
 
+#languageSelect option {
+    background: white;
+    color: #392719;
+}
 .gallery-item h3 {
     padding: 18px;
     color: #79552d;
