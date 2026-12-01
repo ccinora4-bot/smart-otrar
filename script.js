@@ -1,0 +1,1 @@
+console.log("SMART OTRAR сайты іске қосылды!");
