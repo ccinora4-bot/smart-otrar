@@ -186,3 +186,75 @@ function changeLanguage() {
     });
 }
 console.log("SMART OTRAR сайты іске қосылды!");
+// SMART OTRAR AUDIO GUIDE
+
+const audioTexts = {
+    kk: {
+        otyrar: "Отырар — Қазақстанның көне қалаларының бірі. Ол Ұлы Жібек жолы бойында орналасқан маңызды сауда және мәдениет орталығы болған. Қала өзінің бай тарихымен және өркениетімен танымал.",
+        museum: "Отырар мемлекеттік археологиялық музей-қорығы — өңірдің тарихи мұрасын сақтайтын маңызды мәдени орын. Мұнда Отырар тарихына қатысты археологиялық жәдігерлер мен құнды экспонаттар ұсынылған.",
+        arystan: "Арыстан баб кесенесі — Отырар өңіріндегі белгілі тарихи және рухани ескерткіш. Ол халық арасында Арыстан баб есімімен байланысты аңыздар арқылы танымал."
+    },
+
+    ru: {
+        otyrar: "Отырар — один из древнейших городов Казахстана. Он был важным торговым и культурным центром на Великом шёлковом пути. Город известен своей богатой историей и развитой цивилизацией.",
+        museum: "Отырарский государственный археологический музей-заповедник — важное культурное место, которое сохраняет историческое наследие региона. Здесь представлены археологические находки и ценные экспонаты, связанные с историей Отырара.",
+        arystan: "Мавзолей Арыстан баба — известный исторический и духовный памятник Отырарского региона. Он связан с именем Арыстан баба и народными преданиями."
+    },
+
+    en: {
+        otyrar: "Otyrar is one of the ancient cities of Kazakhstan. It was an important trade and cultural center along the Great Silk Road. The city is famous for its rich history and civilization.",
+        museum: "The Otyrar State Archaeological Museum Reserve is an important cultural place that preserves the historical heritage of the region. It presents archaeological discoveries and valuable exhibits related to Otyrar.",
+        arystan: "The Arystan Bab Mausoleum is a famous historical and spiritual monument in the Otyrar region. It is associated with the name of Arystan Bab and local legends."
+    }
+};
+
+function playAudioGuide() {
+    const place = document.getElementById("audioPlace").value;
+    const language = document.documentElement.lang || "kk";
+    const text = (audioTexts[language] || audioTexts.kk)[place];
+
+    window.speechSynthesis.cancel();
+
+    const speech = new SpeechSynthesisUtterance(text);
+    speech.lang = {
+        kk: "kk-KZ",
+        ru: "ru-RU",
+        en: "en-US"
+    }[language] || "kk-KZ";
+
+    speech.rate = 0.9;
+
+    speech.onstart = function () {
+        document.getElementById("audioStatus").textContent =
+            language === "ru" ? "Аудиогид воспроизводится..." :
+            language === "en" ? "Audio guide is playing..." :
+            "Аудиогид ойнатылып жатыр...";
+    };
+
+    speech.onend = function () {
+        document.getElementById("audioStatus").textContent =
+            language === "ru" ? "Прослушивание завершено." :
+            language === "en" ? "Listening completed." :
+            "Тыңдау аяқталды.";
+    };
+
+    speech.onerror = function () {
+        document.getElementById("audioStatus").textContent =
+            language === "ru" ? "Не удалось воспроизвести аудио." :
+            language === "en" ? "Audio playback failed." :
+            "Аудионы ойнату мүмкін болмады.";
+    };
+
+    window.speechSynthesis.speak(speech);
+}
+
+function stopAudioGuide() {
+    window.speechSynthesis.cancel();
+
+    const language = document.documentElement.lang || "kk";
+
+    document.getElementById("audioStatus").textContent =
+        language === "ru" ? "Аудиогид остановлен." :
+        language === "en" ? "Audio guide stopped." :
+        "Аудиогид тоқтатылды.";
+}
