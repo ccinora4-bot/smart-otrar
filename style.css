@@ -39,13 +39,16 @@ nav a:hover {
 }
 
 .hero {
-    min-height: 520px;
-    background: linear-gradient(rgba(25,17,10,.55), rgba(25,17,10,.6)),
-    url("https://images.unsplash.com/photo-1518005020951-eccb494ad742?w=1600") center/cover;
+    min-height: 600px;
     display: flex;
     align-items: center;
-    padding: 60px 10%;
+    justify-content: center;
+    text-align: center;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.55)),
+        url("images/otyrar.jpeg") center/cover no-repeat;
     color: white;
+    padding: 60px 20px;
 }
 
 .hero-content p {
