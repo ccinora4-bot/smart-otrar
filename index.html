@@ -197,6 +197,39 @@
     </div>
 </section>
 
+<!-- AUDIO GUIDE -->
+<section id="audioGuide">
+    <h2 data-i18n="audioTitle">🎧 SMART OTRAR аудиогиді</h2>
+
+    <p data-i18n="audioSubtitle">
+        Тарихи орындар туралы аудио ақпарат тыңдаңыз.
+    </p>
+
+    <div class="audio-box">
+
+        <select id="audioPlace">
+            <option value="otyrar" data-i18n="audioPlace1">Отырар қалашығы</option>
+            <option value="museum" data-i18n="audioPlace2">Отырар музейі</option>
+            <option value="arystan" data-i18n="audioPlace3">Арыстан баб кесенесі</option>
+        </select>
+
+        <div class="audio-buttons">
+            <button onclick="playAudioGuide()" data-i18n="audioPlay">
+                ▶ Тыңдау
+            </button>
+
+            <button onclick="stopAudioGuide()" data-i18n="audioStop">
+                ■ Тоқтату
+            </button>
+        </div>
+
+        <p id="audioStatus" data-i18n="audioReady">
+            Аудиогидті бастау үшін нысанды таңдаңыз.
+        </p>
+
+    </div>
+</section>
+
 <!-- FOOTER -->
 <footer>
     <h2>SMART OTRAR</h2>
