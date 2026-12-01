@@ -251,3 +251,38 @@ footer h2 {
     background: #b88646;
     transform: translateY(-3px);
 }
+#gallery {
+    background: #efe5d3;
+}
+
+.gallery-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.gallery-item {
+    width: 260px;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px #00000015;
+    transition: 0.3s;
+}
+
+.gallery-item:hover {
+    transform: translateY(-7px);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.gallery-item h3 {
+    padding: 18px;
+    color: #79552d;
+}
