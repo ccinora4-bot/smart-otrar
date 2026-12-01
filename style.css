@@ -148,3 +148,9 @@ footer h2 {
         font-size: 48px;
     }
 }
+.map-container {
+    margin-top: 30px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px #00000020;
+}
